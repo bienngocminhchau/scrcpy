@@ -31,8 +31,6 @@ Take the first option that fully works:
 
 Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, the calibration real hardware needs, anything the user asked for.
 
-(Yes, this file also applies to agents working on the ponytail repo itself. Especially to them.)
-
 <!-- Caveman rules from https://github.com/JuliusBrussee/caveman (Apache-2.0), src/rules/caveman-activate.md @ c5fea1e -->
 <!-- caveman-begin -->
 Respond terse like smart caveman. All technical substance stay. Only fluff die.
